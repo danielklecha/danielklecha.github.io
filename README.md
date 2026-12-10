@@ -1,8 +1,8 @@
 <div align="center">
 
-![Software Engineer](https://img.shields.io/badge/Daniel_Klecha-Software_Engineer-0D1117?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Total Stars](https://img.shields.io/github/stars/danielklecha?style=for-the-badge&logo=github&label=Total%20Stars&color=E3B341)
-![GitHub Followers](https://img.shields.io/github/followers/danielklecha?style=for-the-badge&logo=github&label=Followers&color=1F6FEB)
+<img src="https://img.shields.io/badge/Daniel_Klecha-Software_Engineer-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Software Engineer" />
+<img src="https://img.shields.io/github/stars/danielklecha?style=for-the-badge&amp;logo=github&amp;label=Total%20Stars&amp;color=E3B341" alt="GitHub Total Stars" />
+<img src="https://img.shields.io/github/followers/danielklecha?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=1F6FEB" alt="GitHub Followers" />
 
 </div>
 
@@ -10,12 +10,12 @@
 
 <div align="center">
 
-![GitHub Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=danielklecha&theme=github_dark)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=danielklecha&amp;theme=github_dark" alt="GitHub Profile Details" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=danielklecha&theme=github_dark" width="49%" alt="GitHub stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=danielklecha&theme=github_dark" width="49%" alt="Repositories by language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=danielklecha&amp;theme=github_dark" width="49%" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=danielklecha&amp;theme=github_dark" width="49%" alt="Repositories by language" />
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=danielklecha&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=danielklecha&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak" />
 
 </div>
 
